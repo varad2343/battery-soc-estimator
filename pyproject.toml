@@ -1,0 +1,9 @@
+[project]
+name = "battery-soc-estimator"
+version = "0.1.0"
+description = "Equivalent-circuit lithium cell model with Coulomb counting and EKF SOC estimation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
