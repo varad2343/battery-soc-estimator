@@ -1,5 +1,7 @@
 # battery-soc-estimator
 
+![battery-soc-estimator technical overview](docs/figure.jpg)
+
 State-of-charge (SOC) estimation for a lithium-ion cell. The cell is simulated with an
 equivalent-circuit model, the current and voltage sensors add bias and noise, and three
 estimators are compared:
